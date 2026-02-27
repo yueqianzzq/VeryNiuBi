@@ -3,4 +3,5 @@ this is the second line
 this is the third line
 this is the forth line
 add one line
-one more line int master  
+one more line int master
+add one more line
